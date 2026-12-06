@@ -35,3 +35,9 @@ one.
    copy of this repo.
 2. Every group member clones the new repo locally.
 3. Follow `instuctions.md` from Section 0 onward.
+
+
+## Branching strategy:
+Our group used trunk-based strategy.
+Each of our group members worked on a short-lived branch for one focused change and merges it into main as soon as it is reviewed.
+We chose this because our group is small our changes are small and independent, and we do not ship versioned releases, so the long-lived develop, release and hotfix branches of Git Flow would add overhead without any benefit. 
