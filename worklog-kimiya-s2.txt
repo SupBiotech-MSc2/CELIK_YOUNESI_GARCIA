@@ -1,0 +1,266 @@
+fatal: destination path 'protocol-library' already exists and is not an empty directory.
+fatal: not a git repository (or any of the parent directories): .git
+origin	https://github.com/kyounesi/protocol-library.git (fetch)
+origin	https://github.com/kyounesi/protocol-library.git (push)
+# Protocol Library
+
+A small, shared library of short biotechnology lab protocols, maintained by the
+students of the GitHub Practice Course.
+
+This repo is the **upstream** for the Session 2 exercise: you do not edit it
+directly. You **fork** it, make your changes on a branch in your fork, and
+propose them back here with a **pull request**.
+
+## Layout
+
+- `protocols/` — one Markdown file per protocol
+- `contributors/` — one file per student, named `<your-github-username>.md`
+- `CONTRIBUTING.md` — the exact workflow to follow
+- `.github/pull_request_template.md` — what every PR description should contain
+
+## Protocols
+
+- [PCR amplification](protocols/pcr.md)
+- [Agarose gel electrophoresis](protocols/gel-electrophoresis.md)
+- [Western blot](protocols/western-blot.md)
+
+## How to contribute
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md), then pick an open issue labelled
+`good first issue`. Small, focused pull requests are easier (and faster) to review.
+
+## License
+
+See [LICENSE](LICENSE).
+# Contributing
+
+You do not have write access to this repo. Contribute through a fork.
+
+## Workflow
+
+1. **Fork** this repo to your own GitHub account (button at the top right).
+2. **Clone your fork** (not this repo):
+   `git clone https://github.com/<your-username>/protocol-library.git`
+3. **Add this repo as `upstream`** so you can pull in other people's changes later:
+   `git remote add upstream https://github.com/SupBiotech-MSc2/protocol-library.git`
+   Check with `git remote -v`: you should see both `origin` (your fork) and `upstream`.
+4. **Create a branch** for each change, named by type and topic:
+   `git checkout -b fix/pcr-denaturation-temp`
+5. **Make one focused change**, then check it with `git diff`.
+6. **Commit** with a semantic message (`type: short description`):
+   `git commit -m "fix: correct denaturation temperature in PCR protocol"`
+   Types: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`.
+7. **Push the branch to your fork:** `git push origin <branch-name>`
+8. **Open a pull request** from your branch to `main` of this repo and fill in the template.
+9. **Respond to every review comment.** Push fixes as new commits on the same branch;
+   the PR updates automatically.
+
+## If your PR has conflicts
+
+Someone else's merged PR changed the same lines. Update your branch from upstream and resolve:
+
+```
+git switch <branch-name>
+git fetch upstream
+git merge upstream/main
+# edit the conflicted file, remove the <<<<<<< ======= >>>>>>> markers
+git add <file>
+git commit
+git push origin <branch-name>
+```
+
+## Rules
+
+- Never push or commit directly to `main`.
+- One change per PR. Link the issue it solves with `Fixes #<number>`.
+  Exception: for your contributor file (issue #1), write `Refs #1`, so the issue stays open for everyone.
+- Use the branch name and commit type suggested in the issue.
+- Never commit secrets, data files, or editor/OS clutter (see `.gitignore`).
+
+## Reviewing
+
+- Be specific and kind. Explain *why*, not just *what*.
+- Choose one: approve, comment, or request changes.
+- If a protocol step looks scientifically wrong, say what you would expect and why.
+usage: git remote add [<options>] <name> <url>
+
+    -f, --[no-]fetch      fetch the remote branches
+    --[no-]tags           import all tags and associated objects when fetching
+                          or do not fetch any tag at all (--no-tags)
+    -t, --[no-]track <branch>
+                          branch(es) to track
+    -m, --[no-]master <branch>
+                          master branch
+    --[no-]mirror[=(push|fetch)]
+                          set up remote as a mirror to push to or fetch from
+
+origin	https://github.com/kyounesi/protocol-library.git (fetch)
+origin	https://github.com/kyounesi/protocol-library.git (push)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (fetch)
+upstream	https://github.com/SupBiotech-MSc2/protocol-library.git (push)
+On branch docs/add-kyounesi
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	1
+	contributors/kyounesi.md
+	worklog-kimiya-s2.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+origin	https://github.com/kyounesi/protocol-library.git (fetch)
+origin	https://github.com/kyounesi/protocol-library.git (push)
+On branch docs/add-kyounesi
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	contributors/kyounesi.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+diff --git a/contributors/kyounesi.md b/contributors/kyounesi.md
+new file mode 100644
+index 0000000..a292b21
+--- /dev/null
++++ b/contributors/kyounesi.md
+@@ -0,0 +1,6 @@
++# kyounesi
++
++- **Name:** Kimiya YOUNESI
++- **GitHub:** @kyounesi
++- **Group:** CELIK_YOUNESI_GARCIA
++- **Favourite technique:** PCR, because it can turn a tiny amount of DNA into millions of copies
+[docs/add-kyounesi 66d5e3c] docs: add kyounesi to contributors
+ Committer: kimiya <kimiya1379@kimiyas-MacBook-Pro.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 6 insertions(+)
+ create mode 100644 contributors/kyounesi.md
+fatal: 'docs/add-kyounesi' does not appear to be a git repository
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+Everything up-to-date
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+Switched to a new branch 'feat/reverse-transcription-protocol'
+diff --git a/README.md b/README.md
+index 5e800ca..0109f6a 100644
+--- a/README.md
++++ b/README.md
+@@ -19,6 +19,8 @@ propose them back here with a **pull request**.
+ - [PCR amplification](protocols/pcr.md)
+ - [Agarose gel electrophoresis](protocols/gel-electrophoresis.md)
+ - [Western blot](protocols/western-blot.md)
++- [Reverse transcription (cDNA synthesis)](protocols/reverse-transcription.md)
++
+ 
+ ## How to contribute
+ 
+On branch feat/reverse-transcription-protocol
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   README.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	protocols/reverse-transcription.md
+	worklog-kimiya-s2.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+[feat/reverse-transcription-protocol 6554e46] feat: add reverse transcription (cDNA synthesis) protocol
+ Committer: kimiya <kimiya1379@kimiyas-MacBook-Pro.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 38 insertions(+)
+ create mode 100644 protocols/reverse-transcription.md
+Already on 'feat/reverse-transcription-protocol'
+M	README.md
+diff --git a/README.md b/README.md
+index 5e800ca..0109f6a 100644
+--- a/README.md
++++ b/README.md
+@@ -19,6 +19,8 @@ propose them back here with a **pull request**.
+ - [PCR amplification](protocols/pcr.md)
+ - [Agarose gel electrophoresis](protocols/gel-electrophoresis.md)
+ - [Western blot](protocols/western-blot.md)
++- [Reverse transcription (cDNA synthesis)](protocols/reverse-transcription.md)
++
+ 
+ ## How to contribute
+ 
+[feat/reverse-transcription-protocol a7b16e4] docs: add reverse transcription link to the README protocols list
+ Committer: kimiya <kimiya1379@macbookpro.home>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 2 insertions(+)
+diff --git a/protocols/reverse-transcription.md b/protocols/reverse-transcription.md
+index 848f7a3..ccbaf15 100644
+--- a/protocols/reverse-transcription.md
++++ b/protocols/reverse-transcription.md
+@@ -23,6 +23,7 @@ Convert RNA into the complementary DNA(cDNA).
+ -Vortex and briefly centrifuge the 5x SSIV buffer
+ -Add 4 µL of 5× SSIV Buffer, 1 µL of 100 mM DTT, 1 µL of Ribonuclease Inhibitor and 1 µL of SuperScript™ IV Reverse 
+ -Transcriptase (200 U/μL) in a reaction tube.
++-In parallel, prepare a no-RT control: the same mix with 1 micro liter of DEPC-treated water instead of the reverse transcriptase. Any amplification from this tube in the downstream PCR indicates genomic DNA contamination.
+  -Cap the tube, mix, and then briefly centrifuge the contents
+  3)Combine annealed RNA and RT reaction mix
+ -Add RT reaction mix to the RNA-primer mix from step1
+[feat/reverse-transcription-protocol d05a2b0] docs: add no-RT control to reverse transcription protocol
+ Committer: kimiya <kimiya1379@kimiyas-macbook-pro.home>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 1 file changed, 1 insertion(+)
+To https://github.com/kyounesi/protocol-library.git
+   6554e46..d05a2b0  feat/reverse-transcription-protocol -> feat/reverse-transcription-protocol
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+From https://github.com/SupBiotech-MSc2/protocol-library
+ * [new branch]      main       -> upstream/main
+Everything up-to-date
+fatal: ambiguous argument 'oneline': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+# 7: I synced my fork. git fetch upstream brought upstream/main, and git log main..upstream/main plus git diff --stat were both empty, so my main was already up to date. git merge said 'Already up to date' and git push said 'Everything up-to-date'. My fork on GitHub shows: This branch is up to date with SupBiotech-MSc2/protocol-library:main.
+From https://github.com/SupBiotech-MSc2/CELIK_YOUNESI_GARCIA
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+# 8: We chose a trunk-based strategy. I added the two sentences to the README of our Session 1 group repo, committed and pushed to main.
